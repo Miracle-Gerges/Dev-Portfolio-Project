@@ -66,7 +66,9 @@ export default function Contact() {
           <h3>تواصلي معي</h3>
           <p>يسعدني استقبال رسائلك وأسئلتك أو أفكار التعاون. يمكنكِ إرسال رسالة من النموذج التالي.</p>
           <ul>
-            <li>✉️ <span>البريد الإلكتروني: أضيفي بريدك الحقيقي هنا</span></li>
+            <li>✉️ <span>البريد الإلكتروني:<a href="mailto:miraclegerges0@gmail.com">
+  miraclegerges0@gmail.com
+</a></span></li>
             <li>📍 <span>مصر</span></li>
             <li>💻 <span>مهتمة بتطوير الويب وتعلم تقنيات جديدة</span></li>
           </ul>

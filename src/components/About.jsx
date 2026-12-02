@@ -52,25 +52,49 @@ export default function About() {
     <section id="about" className="section about-reference">
       <SectionTitle eyebrow="عني">نبذة مختصرة</SectionTitle>
 
-      <div className="about-grid">
-        <div className="about-text">
-          <p>
-            مطور واجهات ويب بخبرة في تطوير تطبيقات حديثة وسريعة
-            الاستجابة باستخدام React، أركز على تجربة المستخدم
-            والأداء وجودة الكود.
-          </p>
+    
+<div className="about-grid">
 
-          <div className="stats">
-            {STATS.map((s) => (
-              <div key={s.label} className="stat">
-                <StatIcon type={s.icon} />
-                <strong>{s.value}</strong>
-                <span>{s.label}</span>
-              </div>
-            ))}
-          </div>
+  <div className="about-text">
+    <p>
+      مطور واجهات ويب بخبرة في تطوير تطبيقات حديثة وسريعة
+      الاستجابة باستخدام React، أركز على تجربة المستخدم
+      والأداء وجودة الكود.
+    </p>
+
+    <div className="stats">
+      {STATS.map((s) => (
+        <div key={s.label} className="stat">
+          <StatIcon type={s.icon} />
+          <strong>{s.value}</strong>
+          <span>{s.label}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <div className="skills">
+    <h3 className="skills-heading">المهارات التقنية</h3>
+
+    {skills.map((skill) => (
+      <div key={skill.name} className="skill-item">
+        <div className="skill-head">
+          <span>{skill.name}</span>
+          <span>{skill.level}%</span>
+        </div>
+
+        <div className="bar">
+          <div
+            className="fill"
+            style={{ width: `${skill.level}%` }}
+          />
         </div>
       </div>
+    ))}
+  </div>
+
+</div>
+
     </section>
   );
 }

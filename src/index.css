@@ -650,7 +650,57 @@ body { background: #30304A; }
 }
 
 .about-reference .about-grid {
-  display: block;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 30px;
+}
+
+.about-reference .skills {
+  background: #4B3B59;
+  border: 1px solid #68536F;
+  border-radius: 18px;
+  padding: 25px;
+  list-style: none;
+  width: 100%;
+}
+
+.about-reference .skills-heading {
+  color: #F6A6A0;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.about-reference .skill-item {
+  margin-bottom: 22px;
+}
+
+.about-reference .skill-head {
+  display: flex;
+  justify-content: space-between;
+  color: #F3EAF0;
+  margin-bottom: 10px;
+}
+
+.about-reference .bar {
+  width: 100%;
+  height: 9px;
+  background: #3D304B;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.about-reference .fill {
+  height: 100%;
+  background: linear-gradient(90deg, #F6A6A0, #F7C9B9);
+  border-radius: 20px;
+}
+
+@media (max-width: 700px) {
+  .about-reference .about-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .about-reference .about-text p {
